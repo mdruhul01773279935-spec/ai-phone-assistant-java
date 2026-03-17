@@ -1,0 +1,84 @@
+{
+  "apps": {
+    "chrome": {
+      "package": "com.android.chrome", 
+      "aliases": ["browser", "ব্রাউজার", "ক্রোম", "গুগল", "google chrome"]
+    },
+    "whatsapp": {
+      "package": "com.whatsapp", 
+      "aliases": ["হোয়াটসঅ্যাপ", "ওয়াটসঅ্যাপ", "whats app"]
+    },
+    "youtube": {
+      "package": "com.google.android.youtube", 
+      "aliases": ["ইউটিউব", "you tube"]
+    },
+    "facebook": {
+      "package": "com.facebook.katana", 
+      "aliases": ["ফেসবুক", "fb"]
+    },
+    "camera": {
+      "package": "com.android.camera2", 
+      "aliases": ["ক্যামেরা", "cam"]
+    },
+    "gallery": {
+      "package": "com.google.android.apps.photos", 
+      "aliases": ["গ্যালারি", "ছবি", "photos"]
+    },
+    "settings": {
+      "package": "com.android.settings", 
+      "aliases": ["সেটিংস", "setting"]
+    },
+    "calculator": {
+      "package": "com.google.android.calculator", 
+      "aliases": ["ক্যালকুলেটর", "calc"]
+    },
+    "clock": {
+      "package": "com.google.android.deskclock", 
+      "aliases": ["ঘড়ি", "এলার্ম", "alarm", "timer"]
+    },
+    "maps": {
+      "package": "com.google.android.apps.maps", 
+      "aliases": ["ম্যাপ", "গুগল ম্যাপ", "google maps", "navigation"]
+    },
+    "play_store": {
+      "package": "com.android.vending", 
+      "aliases": ["প্লে স্টোর", "play store", "store"]
+    },
+    "phone": {
+      "package": "com.android.dialer", 
+      "aliases": ["ফোন", "কল", "dial", "dialer"]
+    },
+    "messages": {
+      "package": "com.google.android.apps.messaging", 
+      "aliases": ["মেসেজ", "এসএমএস", "sms", "text"]
+    },
+    "contacts": {
+      "package": "com.android.contacts", 
+      "aliases": ["কন্টাক্ট", "পরিচিতি", "contact"]
+    },
+    "telegram": {
+      "package": "org.telegram.messenger", 
+      "aliases": ["টেলিগ্রাম"]
+    },
+    "instagram": {
+      "package": "com.instagram.android", 
+      "aliases": ["ইনস্টাগ্রাম", "insta", "ig"]
+    },
+    "twitter": {
+      "package": "com.twitter.android", 
+      "aliases": ["টুইটার", "এক্স", "x"]
+    },
+    "tiktok": {
+      "package": "com.zhiliaoapp.musically", 
+      "aliases": ["টিকটক", "tik tok"]
+    },
+    "spotify": {
+      "package": "com.spotify.music", 
+      "aliases": ["স্পটিফাই"]
+    },
+    "netflix": {
+      "package": "com.netflix.mediaclient", 
+      "aliases": ["নেটফ্লিক্স"]
+    }
+  }
+}

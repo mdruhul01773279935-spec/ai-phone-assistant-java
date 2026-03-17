@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">এআই ফোন সহকারী</string>
+    <string name="assistant_bubble">সহকারী বাবল</string>
+    <string name="hint_type_command">এখানে কমান্ড লিখুন…</string>
+    <string name="btn_send">পাঠান</string>
+    <string name="settings">সেটিংস</string>
+    <string name="welcome_message">আসসালামু আলাইকুম! 👋 আমি আপনার AI সহকারী। আমাকে কিছু বলুন বা মাইক বাটনে ট্যাপ করুন।</string>
+    <string name="listening">শুনছি…</string>
+    <string name="processing">প্রসেস করছি…</string>
+    <string name="error_no_api_key">দয়া করে সেটিংসে আপনার Gemini API কী সেট করুন</string>
+    <string name="error_voice">ভয়েস রিকগনিশনে সমস্যা হয়েছে</string>
+</resources>
